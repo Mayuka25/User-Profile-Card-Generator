@@ -6,6 +6,12 @@ Built using Python Flask, HTML, CSS, and JavaScript, this application demonstrat
 
 ---
 
+## 🎥 Project Demo
+
+▶️ [Watch Demo Video on YouTube](https://youtu.be/7fjSNSCITq4)
+
+---
+
 ## ✨ Features
 
 ### 👤 Profile Customization
